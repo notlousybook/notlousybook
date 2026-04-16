@@ -7,6 +7,7 @@
 ## About
 
 guh idk (i have migrated Ang! language)
+fun fact (or not): i'm lazyyyy
 
 ## Tech Stack
 
